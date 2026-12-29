@@ -1,0 +1,8 @@
+/target
+/build
+/firmware
+/boot/bios/bios.bin
+/boot/bios/bootia32.efi
+__pycache__/
+*.img
+*.vdi

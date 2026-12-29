@@ -1,0 +1,15 @@
+[package]
+name = "aether-boot"
+description = "UEFI entry point of the Aether kernel"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "aether-boot"
+path = "src/main.rs"
+
+[dependencies]
+aether-gfx = { path = "../gfx" }
+aether-kernel = { path = "../kernel" }
+aether-shell = { path = "../shell" }

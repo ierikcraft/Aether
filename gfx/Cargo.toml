@@ -1,0 +1,6 @@
+[package]
+name = "aether-gfx"
+description = "Small software renderer used by the Aether kernel (boot screen, panic screen, image decoding)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
